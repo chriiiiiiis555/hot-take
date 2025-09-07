@@ -1,0 +1,1 @@
+# HOT TAKE – Bundesliga Tippspiel
